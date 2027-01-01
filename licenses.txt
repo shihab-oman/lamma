@@ -1,0 +1,112 @@
+Flag pictures: country-flag-icons.
+(The MIT License)
+
+Copyright (c) 2020 @catamphetamine <purecatamphetamine@gmail.com>
+
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of this software and associated documentation files (the
+'Software'), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to
+permit persons to whom the Software is furnished to do so, subject to
+the following conditions:
+
+The above copyright notice and this permission notice shall be
+included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+The flags of Iraq, Saudi Arabia, Iran, Oman, Egypt, Brunei and Lebanon: flag-icons.
+The MIT License (MIT)
+
+Copyright (c) 2013 Panayiotis Lipiridis
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies
+of the Software, and to permit persons to whom the Software is furnished to do
+so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Country outlines: Natural Earth (public domain), through world-atlas.
+
+Small pictures: Fluent Emoji, Copyright (c) Microsoft Corporation, MIT License (same text as above).
+
+Sounds in s/. Every clip was trimmed, levelled and saved again as MP3, some were joined, layered or reversed.
+
+CC0 1.0 (public domain) recordings from Freesound, taken from the ESC-50 collection by Karol J. Piczak, https://github.com/karolpiczak/ESC-50:
+  dog: djym, http://www.freesound.org/people/djym/sounds/144028/
+  cat: temawas, http://www.freesound.org/people/temawas/sounds/133047/
+  rooster: signorvaso, http://www.freesound.org/people/signorvaso/sounds/154957/
+  cow: qubodup, http://www.freesound.org/people/qubodup/sounds/181955/
+  sheep: felix.blume, http://www.freesound.org/people/felix.blume/sounds/197408/
+  frog: maphill, http://www.freesound.org/people/maphill/sounds/187201/
+  hen: jsbarrett, http://www.freesound.org/people/jsbarrett/sounds/200330/
+  crow: Frankie01234, http://www.freesound.org/people/Frankie01234/sounds/214869/
+  bee: felix.blume, http://www.freesound.org/people/felix.blume/sounds/197446/
+  baby: PickleJones, http://www.freesound.org/people/PickleJones/sounds/151080/
+  laugh: fattirewhitey, http://www.freesound.org/people/fattirewhitey/sounds/259514/
+  clap: snakebarney, http://www.freesound.org/people/snakebarney/sounds/138114/
+  rain: cognito perceptu, http://www.freesound.org/people/cognito%20perceptu/sounds/17367/
+  thunder: daveincamas, http://www.freesound.org/people/daveincamas/sounds/161519/
+  carhorn: krissyeliot, http://www.freesound.org/people/krissyeliot/sounds/125520/
+  alarm: galeku, http://www.freesound.org/people/galeku/sounds/74517/
+  knock: FreqMan, http://www.freesound.org/people/FreqMan/sounds/144510/
+  snore: trentbh, http://www.freesound.org/people/trentbh/sounds/233312/
+  sneeze: domrodrig, http://www.freesound.org/people/domrodrig/sounds/119102/
+  cough: poorenglishjuggler, http://www.freesound.org/people/poorenglishjuggler/sounds/155650/
+  fireworks: soundmary, http://www.freesound.org/people/soundmary/sounds/117617/
+  glass: m1a2t3z4, http://www.freesound.org/people/m1a2t3z4/sounds/112213/
+  siren: guitarguy1985, http://www.freesound.org/people/guitarguy1985/sounds/70936/
+  heli: senorstudy, http://www.freesound.org/people/senorstudy/sounds/172649/
+  train: felix.blume, http://www.freesound.org/people/felix.blume/sounds/136451/
+  waves: Carlvus, http://www.freesound.org/people/Carlvus/sounds/182613/
+  typing: BigKahuna360, http://www.freesound.org/people/BigKahuna360/sounds/155568/
+  toilet: LanDub, http://www.freesound.org/people/LanDub/sounds/182404/
+  cricket: Znalac, http://www.freesound.org/people/Znalac/sounds/163697/
+  birds: urupin, http://www.freesound.org/people/urupin/sounds/122616/
+  fire: Everard, http://www.freesound.org/people/Everard/sounds/17808/
+  pour: lucaslara, http://www.freesound.org/people/lucaslara/sounds/154439/
+  brush: lucaslara, http://www.freesound.org/people/lucaslara/sounds/154405/
+  vacuum: winsx87, http://www.freesound.org/people/winsx87/sounds/152020/
+  clock: Adam_N, http://www.freesound.org/people/Adam_N/sounds/164688/
+  handsaw: BitsyMcNics, http://www.freesound.org/people/BitsyMcNics/sounds/251645/
+  chainsaw: esperri, http://www.freesound.org/people/esperri/sounds/118972/
+  plane: mffm, http://www.freesound.org/people/mffm/sounds/235956/
+  creak: kyles, http://www.freesound.org/people/kyles/sounds/51805/
+  churchbell: dADDoiT, http://www.freesound.org/people/dADDoiT/sounds/56926/
+  steps: Ryding, http://www.freesound.org/people/Ryding/sounds/94343/
+  can: cloudyeyetavern, http://www.freesound.org/people/cloudyeyetavern/sounds/148932/
+  x-cheer, x-win (applause): snakebarney, http://www.freesound.org/people/snakebarney/sounds/138114/
+  x-win (fireworks): soundmary, http://www.freesound.org/people/soundmary/sounds/117617/
+
+GNU GPL, https://www.gnu.org/licenses/gpl-3.0.html (version 2 or later: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html). The original files are in the packages named here, all in the Ubuntu archive:
+  Tux Paint Stamps (tuxpaint-stamps 2022.06.04, GPL 2 or later), animal sounds from Childsplay, (c) 2002-2005 Stas Zytkiewicz, adapted by Pere Pujal i Carabantes: donkey=donkey, camel=camel, elephant=elephant, chimp=chimp, mosquito=mosquito, dolphin=dolphin, turkey=turkey, cuckoo=cuckoo, whale=whale
+  Tux Football (tuxfootball 0.3.1, GPL 2 or later), (c) 2003, 2007 Jason Wood, 2010 Christoph Brill: whistle=refwhistlelong, cheer=crowdcheer, the crowd in x-cheer, x-oh and x-win
+  GCompris (gcompris-qt 4.0, GPL 3 or later), (c) the GCompris developers; instruments recorded by Sylvain Dechy, Jerome Blanchard, Julie Jules and Chloe Tuvuku; clips whose name starts with LR by Lionel Allorge and Yves Combe (Free Art Licence, https://artlibre.org/licence/lal/en/): horse=horse, duck=duck, heart=LRHeart_beat_01_LA, engine=LRStartAndStopCarEngine1LACut, sax=saxophone, maracas=maracas, didge=australia, tuba=tuba, the drum roll in x-win
+  qABCs (qabcs 1.0.2, GPL 3 or later), (c) 2019-2020 DanSoft: lion=lion, owl=owl, wolf=wolf, zipper=zipper, ball=rubber_ball, harmonica=harmonica, zurna=zurna, ney (one note, played at several pitches)
+
+CC BY-SA 3.0, https://creativecommons.org/licenses/by-sa/3.0/ (these clips may be reused under the same licence):
+  Scratch 1.4, (c) Lifelong Kindergarten Group, MIT Media Lab: snap=FingerSnap, goose=Goose, gong=Gong
+  Lugaru HD (lugaru-data 1.2), (c) 2003, 2010 Wolfire Games: hawk=Hawk
+CC BY 3.0, https://creativecommons.org/licenses/by/3.0/: cash: kiddpark, https://freesound.org/people/kiddpark/sounds/201159/
+CC0 1.0: Sonic Pi samples: tabla=loop_tabla (lezaarth, http://freesound.org/people/lezaarth/sounds/242591/)
+Played for this game on the MuseScore General sound library (MIT, (c) 2018-2021 S. Christian Collins, Frank Wen, Michael Cowgill and others); classical themes are in the public domain: piano, guitar, drums, violin, flute, trumpet, accordion, harp, eguitar, tambourine, bagpipe, musicbox, fifth, organ, cello, clarinet, xylophone, sitar, banjo, steeldrum, koto, castanets, harpsichord, elise, turca, spring, swan
+Made from the clips above: p-farm, p-stadium, p-kids, p-camp, p-office, p-street, p-wood, t-catrain, t-babyvac, t-snorecat, t-dogtrain, t-horsethun, t-duckpiano, t-lionviolin, t-crowclock, r-rooster, r-glass, r-horse, r-laugh, r-piano, n-four, n-five, n-three, d-dog, d-crow, d-frog
